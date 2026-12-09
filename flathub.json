@@ -1,4 +1,4 @@
 {
   "only-arches": ["x86_64"],
-  "end-of-life": "This application is no longer maintained."
+  "end-of-life": "This flatpak is no longer maintained."
 }
